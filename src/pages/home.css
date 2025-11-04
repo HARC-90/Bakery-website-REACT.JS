@@ -1,0 +1,224 @@
+/* ====== RESET ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ====== GLOBAL ====== */
+body {
+  background: url("/assets/pexels-daliladalprat-2043569.jpg") no-repeat center center fixed;
+  background-size: cover;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  overflow-x: hidden; /* Removes unwanted horizontal scroll */
+  text-align: center;
+}
+
+/* Limit container width + center all */
+.container,
+.container-fluid {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(90deg, #ad5605, #63390a);
+  border-radius: 50px;
+  margin: 20px auto;
+  padding: 10px 30px;
+  width: fit-content;
+}
+
+.navbar-brand img {
+  height: 80px !important;
+  filter: drop-shadow(0 0 4px white);
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.navbar-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar-nav .nav-item {
+  margin: 0 12px;
+}
+
+.navbar-nav .nav-link {
+  color: white !important;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: rgb(209, 0, 176) !important;
+}
+
+/* ====== ABOUT/CONTACT SECTION ====== */
+.contact-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  background: url("/assets/pexels-rachel-claire-5531288.jpg") no-repeat center center;
+  background-size: cover;
+  padding: 60px 30px;
+  margin: 50px auto;
+  color: #fff;
+  border-top: 2px solid rgb(155, 5, 147);
+  border-bottom: 2px solid rgb(155, 5, 147);
+  border-radius: 15px;
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+}
+
+.contact-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 15px;
+  z-index: -1;
+}
+
+.contact-left,
+.contact-right {
+  flex: 1 1 45%;
+  margin: 20px;
+  text-align: center;
+}
+
+.contact-logo {
+  width: 250px;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 0 6px #fff);
+}
+
+.contact-left p,
+.contact-right p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.contact-right h3 {
+  font-size: 28px;
+  color: rgb(209, 0, 176);
+  margin-bottom: 15px;
+}
+
+.trust-icons img {
+  height: 50px;
+  margin: 10px;
+  transition: transform 0.3s;
+}
+
+.trust-icons img:hover {
+  transform: scale(1.1);
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: rgb(209, 0, 176);
+}
+
+.social-icons i {
+  margin-right: 8px;
+  color: rgb(209, 0, 176);
+}
+
+/* ====== FOOTER ====== */
+.footer {
+  background-color: #000;
+  border-top: 2px solid rgb(155, 5, 147);
+  box-shadow: 0 -2px 10px #5c045444;
+  padding: 25px 40px;
+  text-align: center;
+  color: #fff;
+  border-radius: 12px;
+  margin: 40px auto 0;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: rgb(209, 0, 176);
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 992px) {
+  .navbar {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  .contact-section {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .contact-left,
+  .contact-right {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar-brand img {
+    height: 65px !important;
+  }
+
+  .contact-logo {
+    width: 200px;
+  }
+
+  .footer {
+    padding: 15px;
+  }
+
+  .contact-left p,
+  .contact-right p {
+    font-size: 16px;
+  }
+
+  .contact-right h3 {
+    font-size: 24px;
+  }
+}
